@@ -1,5 +1,5 @@
 # Accelerometer Based Calculator For Visually-Impaired People Using Mobile Devices
-This is a master of science thesis by Doğukan Erenel and advisor Assoc. Prof. Haluk Bingöl. 
+This is a master of science thesis by Doğukan Erenel and advisor Assoc. Prof. Haluk Bingöl.   
 More Info : http://soslab.cmpe.boun.edu.tr/doku.php/wiki/theses/abc
 
 ## Acknowledgements
